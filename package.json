@@ -1,0 +1,36 @@
+{
+  "name": "pi-claude-code",
+  "version": "0.1.0",
+  "description": "Extensión para Pi Code Agent que envuelve la CLI de Claude Code y enruta el tráfico de modelos a través de ella.",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Tests not yet ported\""
+  },
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "claude",
+    "claude-code",
+    "coding-agent"
+  ],
+  "license": "MIT",
+  "author": "loonbac",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loonbac/pi-claude-code.git"
+  },
+  "bugs": {
+    "url": "https://github.com/loonbac/pi-claude-code/issues"
+  },
+  "homepage": "https://github.com/loonbac/pi-claude-code",
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*"
+  }
+}
